@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://patiruma-netizen.github.io/krabby_patty_maker/sitemap.xml
